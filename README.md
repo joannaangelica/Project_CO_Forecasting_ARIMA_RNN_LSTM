@@ -57,7 +57,7 @@ Evaluasi pada 59 hari terakhir (5 Februari – 4 April 2005):
 ## Cara Menjalankan
 
 1. Unduh `AirQualityUCI.xlsx` dari repositori atau dari [halaman dataset UCI](https://archive.ics.uci.edu/dataset/360/air+quality).
-2. Buka notebook di Google Colab (tombol **Open In Colab** di atas).
+2. Buka notebook di Google Colab.
 3. Unggah `AirQualityUCI.xlsx` ke folder `/content` pada Colab.
 4. Jalankan seluruh sel secara berurutan (`Runtime` lalu `Run all`). Proses tuning memerlukan sekitar 10 menit pada CPU Colab.
 
